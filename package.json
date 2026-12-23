@@ -1,0 +1,39 @@
+{
+  "name": "@beatapi/google-flow-mcp",
+  "version": "0.1.0",
+  "description": "Google Flow API alternative. Generate Nano Banana 3 keyframes and Veo 3.1 clips over MCP.",
+  "author": "BeatAPI",
+  "license": "MIT",
+  "homepage": "https://beatapi.io/veo-3.1-api",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BeatAPI/google-flow-mcp.git"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node --check index.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "client.mjs",
+    "server.json"
+  ],
+  "keywords": [
+    "google-flow-api",
+    "veo-3-1",
+    "beatapi",
+    "image-to-video"
+  ],
+  "type": "module",
+  "mcpName": "io.github.BeatAPI/google-flow-mcp",
+  "bin": {
+    "google-flow-mcp": "index.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  }
+}

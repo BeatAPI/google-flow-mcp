@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.BeatAPI/google-flow-mcp",
+  "title": "Google Flow API alternative by BeatAPI",
+  "description": "Make Nano Banana 3 frames and Veo 3.1 videos. Estimate video costs offline.",
+  "version": "0.1.0",
+  "websiteUrl": "https://beatapi.io/veo-3.1-api",
+  "repository": {
+    "url": "https://github.com/BeatAPI/google-flow-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@beatapi/google-flow-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "BEATAPI_API_KEY",
+          "description": "Required for API calls. Offline estimates need no key.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
