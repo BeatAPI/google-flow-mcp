@@ -4,6 +4,8 @@
 
 Generate Nano Banana 3 keyframes and Veo 3.1 clips over MCP. One BeatAPI key covers the workflow. Google Flow has no public API. This independent integration uses BeatAPI REST endpoints without Google subscription cookies, browser automation or a Google Cloud billing account.
 
+[Read the Veo 3.1 pricing guide on GitBook](https://wmhub.gitbook.io/beatapi/model-guides/google-flow-api-veo-3-1-alternative-guide) · [Preview episode 13 on Spotify](https://open.spotify.com/embed/episode/6pMTWzcyttHGy3IdKzak3k)
+
 ## Budget an eight-second shot
 
 Native audio is included. Prices in USD per clip, checked [December 23, 2026](https://api.beatapi.io/v1/pricing).
