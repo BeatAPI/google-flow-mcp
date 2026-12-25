@@ -32,6 +32,12 @@ Install Node.js 22+ and add this stdio server to an MCP client. Pass `BEATAPI_AP
 
 Only approve prompts and media you have permission to send. Stop on failed status and review the error before trying another job.
 
+## Glama
+
+[![BeatAPI Google Flow MCP server](https://glama.ai/mcp/servers/BeatAPI/google-flow-mcp/badges/score.svg)](https://glama.ai/mcp/servers/BeatAPI/google-flow-mcp)
+
+[Browse the tools and quality score](https://glama.ai/mcp/servers/BeatAPI/google-flow-mcp) or try the local cost estimator in [MCP Inspector](https://glama.ai/mcp/inspector).
+
 ## Local verification
 
 Run `npm test` to launch a local stdio client and check discovery and estimates. No paid rendering is required.
