@@ -1,6 +1,6 @@
 # Google Flow API Alternative powered by Veo 3.1
 
-[Explore the Veo 3.1 API](https://beatapi.io/veo-3.1-api) · [Google Flow API guide](https://beatapi.io/blog/google-flow-api) · [Request fields](https://beatapi.io/docs/api-reference/video-api/veo-3-1)
+[Explore the Veo 3.1 API](https://beatapi.io/veo-3.1-api) · [Veo 3.1 prompt gallery](https://github.com/BeatAPI/awesome-veo-3-1-prompts) · [Google Flow API guide](https://beatapi.io/blog/google-flow-api) · [Request fields](https://beatapi.io/docs/api-reference/video-api/veo-3-1)
 
 Generate Nano Banana 3 keyframes and Veo 3.1 clips over MCP. One BeatAPI key covers the workflow. Google Flow has no public API. This independent integration uses BeatAPI REST endpoints without Google subscription cookies, browser automation or a Google Cloud billing account.
 
