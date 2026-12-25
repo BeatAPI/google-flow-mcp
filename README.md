@@ -42,4 +42,8 @@ Only approve prompts and media you have permission to send. Stop on failed statu
 
 Run `npm test` to launch a local stdio client and check discovery and estimates. No paid rendering is required.
 
+## Video examples
+
+[Veo 3.1 Prompts & Google Flow Video Prompts](https://github.com/BeatAPI/awesome-veo-3-1-prompts) features 220 community video cases, including 40 with creator prompt excerpts.
+
 MIT license.
